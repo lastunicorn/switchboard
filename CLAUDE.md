@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-`Switchboard` is a .NET library that helps you create plug-ins in C#. `PluginLoader` loads the plug-in types from a directory, and `PluginFactory<T>` creates a plug-in by its name. It is published on nuget.org as `Switchboard`; the assembly names and namespaces start with `DustInTheWind.`.
+`Switchboard` is a .NET library that helps you create plug-ins in C#. `PluginLoader` loads the plug-in types from a directory, and `PluginFactory<T>` creates a plug-in by its name. It is published on nuget.org as `DustInTheWind.Switchboard`, since a deleted package holds the `Switchboard` ID; the assembly names and namespaces start with `DustInTheWind.`.
 
 The solution `Switchboard.slnx` has these projects under `sources/`:
 

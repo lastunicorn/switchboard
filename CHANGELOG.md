@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- [change] The package ID is `DustInTheWind.Switchboard`, since nuget.org keeps the `Switchboard` ID
+  for a deleted package of another owner.
+
 ## v0.1.0
 
 - [new] Load plug-ins from a directory and create them by name.

@@ -63,7 +63,7 @@ A package reference, with its version unless the solution manages versions centr
 
 ```xml
 <ItemGroup>
-	<PackageReference Include="Switchboard" ExcludeAssets="runtime" />
+	<PackageReference Include="DustInTheWind.Switchboard" ExcludeAssets="runtime" />
 </ItemGroup>
 ```
 
@@ -220,7 +220,7 @@ And a plug-in project:
 
 	<ItemGroup>
 		<!-- Shared with the application, so left out of the output. -->
-		<PackageReference Include="Switchboard" ExcludeAssets="runtime" />
+		<PackageReference Include="DustInTheWind.Switchboard" ExcludeAssets="runtime" />
 		<ProjectReference Include="..\MyApp.Contract\MyApp.Contract.csproj" Private="false" ExcludeAssets="runtime" />
 	</ItemGroup>
 

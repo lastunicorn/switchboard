@@ -6,7 +6,7 @@
 	</PropertyGroup>
 
 	<PropertyGroup>
-		<PackageId>Switchboard</PackageId>
+		<PackageId>DustInTheWind.Switchboard</PackageId>
 		<Product>Switchboard</Product>
 		<Description>Loads plug-ins from the .dll files of a directory, and creates each one by its name, as a switchboard operator connected a caller to the line they asked for.</Description>
 		<PackageTags>plugin plug-in assembly loading</PackageTags>

@@ -1,6 +1,6 @@
 # Switchboard
 
-[![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/lastunicorn/switchboard) [![GitHub Build](https://img.shields.io/github/actions/workflow/status/lastunicorn/switchboard/build-master.yml?logo=github)](https://github.com/lastunicorn/switchboard/actions/workflows/build-master.yml) [![NuGet Version](https://img.shields.io/nuget/v/Switchboard?logo=nuget)](https://www.nuget.org/packages/Switchboard) [![NuGet Downloads](https://img.shields.io/nuget/dt/Switchboard?logo=nuget)](https://www.nuget.org/packages/Switchboard)
+[![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/lastunicorn/switchboard) [![GitHub Build](https://img.shields.io/github/actions/workflow/status/lastunicorn/switchboard/build-master.yml?logo=github)](https://github.com/lastunicorn/switchboard/actions/workflows/build-master.yml) [![NuGet Version](https://img.shields.io/nuget/v/DustInTheWind.Switchboard?logo=nuget)](https://www.nuget.org/packages/DustInTheWind.Switchboard) [![NuGet Downloads](https://img.shields.io/nuget/dt/DustInTheWind.Switchboard?logo=nuget)](https://www.nuget.org/packages/DustInTheWind.Switchboard)
 
 `Switchboard` is a .NET library that helps you create plug-ins in C#.
 
@@ -9,13 +9,13 @@
 Package Manager:
 
 ```powershell
-Install-Package Switchboard
+Install-Package DustInTheWind.Switchboard
 ```
 
 .NET CLI:
 
 ```bash
-dotnet add package Switchboard
+dotnet add package DustInTheWind.Switchboard
 ```
 
 ## Runtime Requirements
