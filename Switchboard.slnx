@@ -1,11 +1,15 @@
 <Solution>
+	<Folder Name="/Demo/">
+		<Project Path="sources/Switchboard.Demo.Contract/Switchboard.Demo.Contract.csproj" />
+		<Project Path="sources/Switchboard.Demo.Plugins/Switchboard.Demo.Plugins.csproj" />
+		<Project Path="sources/Switchboard.Demo/Switchboard.Demo.csproj" />
+	</Folder>
 	<Folder Name="/Tests/">
 		<Project Path="sources/Switchboard.Tests.Contract/Switchboard.Tests.Contract.csproj" />
 		<Project Path="sources/Switchboard.Tests.PluginDependency/Switchboard.Tests.PluginDependency.csproj" />
 		<Project Path="sources/Switchboard.Tests.Plugins/Switchboard.Tests.Plugins.csproj" />
 		<Project Path="sources/Switchboard.Tests/Switchboard.Tests.csproj" />
 	</Folder>
-	<Project Path="sources/Switchboard.Demo/Switchboard.Demo.csproj" />
 	<Project Path="sources/Switchboard.Setup.Microsoft/Switchboard.Setup.Microsoft.csproj" />
 	<Project Path="sources/Switchboard/Switchboard.csproj" />
 </Solution>

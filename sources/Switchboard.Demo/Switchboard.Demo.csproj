@@ -9,6 +9,35 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Switchboard\Switchboard.csproj" />
+		<ProjectReference Include="..\Switchboard.Demo.Contract\Switchboard.Demo.Contract.csproj" />
 	</ItemGroup>
+
+	<ItemGroup>
+		<PluginProject Include="..\Switchboard.Demo.Plugins\Switchboard.Demo.Plugins.csproj" />
+
+		<!-- Built first, but not referenced: the demo loads its plug-ins from plugins/. -->
+		<ProjectReference Include="@(PluginProject)" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+	<!-- The files of the plug-in projects' output, which go into plugins/ beside the executable. -->
+	<Target Name="GetPluginFiles">
+		<MSBuild Projects="@(PluginProject)" Targets="GetTargetPath">
+			<Output TaskParameter="TargetOutputs" ItemName="PluginAssembly" />
+		</MSBuild>
+		<ItemGroup>
+			<PluginFile Include="%(PluginAssembly.RootDir)%(PluginAssembly.Directory)*.*" />
+		</ItemGroup>
+	</Target>
+
+	<!-- Recorded as files the build writes, so that dotnet clean deletes them. Recording them after the build would be too late. -->
+	<Target Name="CopyPluginsToOutput" AfterTargets="CopyFilesToOutputDirectory" DependsOnTargets="GetPluginFiles">
+		<Copy SourceFiles="@(PluginFile)" DestinationFolder="$(OutDir)plugins" SkipUnchangedFiles="true">
+			<Output TaskParameter="DestinationFiles" ItemName="FileWrites" />
+		</Copy>
+	</Target>
+
+	<Target Name="CopyPluginsToPublishDirectory" AfterTargets="Publish" DependsOnTargets="GetPluginFiles">
+		<Copy SourceFiles="@(PluginFile)" DestinationFolder="$(PublishDir)plugins" SkipUnchangedFiles="true" />
+	</Target>
 
 </Project>

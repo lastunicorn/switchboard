@@ -41,8 +41,12 @@ dotnet add package DustInTheWind.Switchboard
 
 The repository includes a sample CLI project in `sources/Switchboard.Demo` that demonstrates:
 
-- {what it reads or processes}
-- {what it outputs}
+- loading the plug-ins of `sources/Switchboard.Demo.Plugins`, which its build copies into `plugins/` beside the executable, as [Deploying plug-ins with the build](doc/deploying-plugins.md) describes
+- listing their names, and running the one named on the command line (`hello` by default):
+
+```bash
+dotnet run --project sources/Switchboard.Demo -- goodbye
+```
 
 You can use this project as a reference implementation.
 

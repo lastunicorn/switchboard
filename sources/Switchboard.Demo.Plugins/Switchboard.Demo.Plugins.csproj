@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<AssemblyName>DustInTheWind.Switchboard.Demo.Plugins</AssemblyName>
+		<RootNamespace>DustInTheWind.Switchboard.Demo.Plugins</RootNamespace>
+		<IsPackable>false</IsPackable>
+		<EnableDynamicLoading>true</EnableDynamicLoading>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Shared with the demo, which loads the plug-ins, so left out of the output. -->
+		<ProjectReference Include="..\Switchboard\Switchboard.csproj" Private="false" ExcludeAssets="runtime" />
+		<ProjectReference Include="..\Switchboard.Demo.Contract\Switchboard.Demo.Contract.csproj" Private="false" ExcludeAssets="runtime" />
+	</ItemGroup>
+
+</Project>
