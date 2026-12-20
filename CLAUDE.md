@@ -9,7 +9,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 The solution `Switchboard.slnx` has these projects under `sources/`:
 
 - `Switchboard`: the library, the only project the publish workflow packs. Targets `net8.0`.
-- `Switchboard.Setup.Microsoft`: `AddPlugins<T>`, which registers the plug-ins in the Microsoft dependency injection container. Targets `net8.0`.
 - `Switchboard.Demo`: a console app that loads the plug-ins of `Switchboard.Demo.Plugins`, which implement the interface in `Switchboard.Demo.Contract`. Targets `net10.0`.
 - `Switchboard.Tests`: the tests (xunit v3). `Switchboard.Tests.Plugins`, `Switchboard.Tests.Contract` and `Switchboard.Tests.PluginDependency` are the plug-ins they load, their interface and a dependency of theirs.
 

@@ -10,6 +10,5 @@
 		<Project Path="sources/Switchboard.Tests.Plugins/Switchboard.Tests.Plugins.csproj" />
 		<Project Path="sources/Switchboard.Tests/Switchboard.Tests.csproj" />
 	</Folder>
-	<Project Path="sources/Switchboard.Setup.Microsoft/Switchboard.Setup.Microsoft.csproj" />
 	<Project Path="sources/Switchboard/Switchboard.csproj" />
 </Solution>

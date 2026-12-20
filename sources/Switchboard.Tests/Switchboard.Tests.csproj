@@ -16,7 +16,6 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Switchboard\Switchboard.csproj" />
-		<ProjectReference Include="..\Switchboard.Setup.Microsoft\Switchboard.Setup.Microsoft.csproj" />
 		<ProjectReference Include="..\Switchboard.Tests.Contract\Switchboard.Tests.Contract.csproj" />
 	</ItemGroup>
 
