@@ -5,7 +5,7 @@ Conventions for the C# code. `.editorconfig` holds the formatting settings, and 
 ## Files and namespaces
 
 - Indent with tabs. `.cs` files use CRLF line endings and no final newline.
-- Put one type per file, named after it. The records nested in an outcome stay in their parent's file.
+- Put one type per file, named after it.
 - Namespaces are file-scoped and match the folder.
 - `using` directives go outside the namespace, `System` first.
 
@@ -14,7 +14,7 @@ Conventions for the C# code. `.editorconfig` holds the formatting settings, and 
 - Use explicit types, never `var`.
 - Prefer primary constructors.
 - Use expression bodies for properties, accessors and lambdas, but not for methods or constructors.
-- Public types and members carry an XML `<summary>`, as every example in the blueprint does. Test methods are the exception: their name, a sentence in PascalCase (`CreatesANewInstanceAtEachCall`), says what they check.
+- Public types and members carry an XML `<summary>`. Test methods are the exception: their name, a sentence in PascalCase (`CreatesANewInstanceAtEachCall`), says what they check.
 
 ## Lambda parameters
 
