@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<AssemblyName>DustInTheWind.Switchboard.Tests.Plugins</AssemblyName>
+		<RootNamespace>DustInTheWind.Switchboard.Tests.Plugins</RootNamespace>
+		<IsPackable>false</IsPackable>
+		<EnableDynamicLoading>true</EnableDynamicLoading>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Shared with the application that loads the plug-ins, so left out of the output. -->
+		<ProjectReference Include="..\Switchboard\Switchboard.csproj" Private="false" ExcludeAssets="runtime" />
+		<ProjectReference Include="..\Switchboard.Tests.Contract\Switchboard.Tests.Contract.csproj" Private="false" ExcludeAssets="runtime" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- The plug-ins' own dependency, which the application does not have. -->
+		<ProjectReference Include="..\Switchboard.Tests.PluginDependency\Switchboard.Tests.PluginDependency.csproj" />
+	</ItemGroup>
+
+</Project>

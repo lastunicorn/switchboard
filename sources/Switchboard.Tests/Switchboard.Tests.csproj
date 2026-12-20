@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<IsPackable>false</IsPackable>
+		<AssemblyName>DustInTheWind.$(MSBuildProjectName)</AssemblyName>
+		<RootNamespace>DustInTheWind.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="coverlet.collector" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" />
+		<PackageReference Include="xunit.runner.visualstudio" />
+		<PackageReference Include="xunit.v3.mtp-off" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Switchboard\Switchboard.csproj" />
+		<ProjectReference Include="..\Switchboard.Setup.Microsoft\Switchboard.Setup.Microsoft.csproj" />
+		<ProjectReference Include="..\Switchboard.Tests.Contract\Switchboard.Tests.Contract.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="Xunit" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Built first, but not referenced: the tests load its plug-ins from plugins/, as an application would. -->
+		<ProjectReference Include="..\Switchboard.Tests.Plugins\Switchboard.Tests.Plugins.csproj" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+	<!-- Recorded as files the build writes, like the strategies the Cli copies, so that dotnet clean deletes them. -->
+	<Target Name="CopyFixturePlugins" AfterTargets="CopyFilesToOutputDirectory">
+		<MSBuild Projects="..\Switchboard.Tests.Plugins\Switchboard.Tests.Plugins.csproj" Targets="GetTargetPath">
+			<Output TaskParameter="TargetOutputs" ItemName="FixturePluginsAssembly" />
+		</MSBuild>
+		<PropertyGroup>
+			<FixturePluginsOutputDir>@(FixturePluginsAssembly->'%(RootDir)%(Directory)')</FixturePluginsOutputDir>
+		</PropertyGroup>
+		<ItemGroup>
+			<FixturePluginsFile Include="$(FixturePluginsOutputDir)*.*" />
+		</ItemGroup>
+		<Copy SourceFiles="@(FixturePluginsFile)" DestinationFolder="$(OutDir)plugins" SkipUnchangedFiles="true">
+			<Output TaskParameter="DestinationFiles" ItemName="FileWrites" />
+		</Copy>
+	</Target>
+
+</Project>

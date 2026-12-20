@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<AssemblyName>DustInTheWind.Switchboard.Tests.Contract</AssemblyName>
+		<RootNamespace>DustInTheWind.Switchboard.Tests.Contract</RootNamespace>
+		<IsPackable>false</IsPackable>
+	</PropertyGroup>
+
+</Project>

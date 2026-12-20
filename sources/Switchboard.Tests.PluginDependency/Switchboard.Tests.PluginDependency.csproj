@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<AssemblyName>DustInTheWind.Switchboard.Tests.PluginDependency</AssemblyName>
+		<RootNamespace>DustInTheWind.Switchboard.Tests.PluginDependency</RootNamespace>
+		<IsPackable>false</IsPackable>
+	</PropertyGroup>
+
+</Project>
