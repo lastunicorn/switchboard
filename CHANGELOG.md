@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.2.0
+
 - [change] The package ID is `DustInTheWind.Switchboard`, since nuget.org keeps the `Switchboard` ID
   for a deleted package of another owner.
 
